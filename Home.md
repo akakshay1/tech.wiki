@@ -1,1 +1,1 @@
-Welcome to the cloudaeon wiki!
+Welcome to the tech wiki!
